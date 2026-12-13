@@ -134,6 +134,7 @@ regular expressions. This information was manually collected using the
 To Do: Compare these tools against the real world CVEs listed above to find the
 strengths and weaknesses of each tool. Or is there a "best" tool?
 
+- https://github.com/mheci/money-regex-nlp-mcp (JavaScript AST ReDoS catastrophic-backtracking detector & MCP server, active in 2026)
 - https://github.com/doyensec/regexploit (last commit in 2021)
 - https://www.regexbuddy.com/debug.html (last updated in 2021)
 - https://github.com/jkutner/saferegex (last commit in 2020)
